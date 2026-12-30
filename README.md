@@ -1,5 +1,9 @@
 # alexos12.tech
 
+<p align="center">
+  <img src="assets/img/favicon/apple-touch-icon.png" alt="Баннер">
+</p>
+
 Personal engineering portfolio hosted on GitHub Pages with client-side `RU / EN` localization.
 
 ## Overview
